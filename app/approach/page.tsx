@@ -6,7 +6,7 @@ import { BUILD_PRINCIPLES } from "@/lib/experience";
 export const metadata: Metadata = {
   title: "How I work",
   description:
-    "Product judgment, full-stack ownership, and an AI-agent-orchestrated delivery workflow with responsibility for production outcomes.",
+    "How Ethan Teng builds software, works with AI agents, and keeps things running after launch.",
 };
 
 export default function ApproachPage() {
@@ -14,10 +14,10 @@ export default function ApproachPage() {
     <>
       <PageIntro
         label="How I work"
-        title="From product judgment to production."
+        title="From the first idea to the next update."
       >
-        In my own products and consulting work, I stay close to the problem, the
-        code, and the people who depend on it.
+        I help decide what to build, write the code, and look after it once
+        people are using it. Here’s how I approach the work.
       </PageIntro>
       <ConsultingNav current="/approach" />
       <section
@@ -27,7 +27,7 @@ export default function ApproachPage() {
         {BUILD_PRINCIPLES.map((item, index) => (
           <article key={item.title} className="detail-row">
             <div>
-              <p className="eyebrow">0{index + 1} / Principle</p>
+              <p className="eyebrow">0{index + 1}</p>
               <h2>{item.title}</h2>
             </div>
             <p>{item.description}</p>
@@ -37,25 +37,25 @@ export default function ApproachPage() {
       <section className="career-section">
         <div className="wrap about-grid">
           <div>
-            <p className="eyebrow subtle">In practice / Navi Nurses</p>
+            <p className="eyebrow subtle">At Navi Nurses</p>
             <h2 className="mt-4 text-3xl font-medium tracking-tight">
-              A connected delivery workflow.
+              Keeping the whole thing running.
             </h2>
           </div>
           <div className="about-copy">
             <p>
-              At Navi Nurses, changes can touch .NET / XAF APIs, React web,
-              React Native mobile, chat, and Azure infrastructure. I own the
-              connections between those systems as well as the release process.
+              An update might involve .NET / XAF APIs, the React website,
+              React Native mobile apps, chat, or Azure servers. I work across
+              those systems and manage how updates get released.
             </p>
             <p>
-              I orchestrate AI agents across delivery. I remain responsible for
-              architecture, reviewing the work, checking that it behaves as
-              intended, and the outcome in production.
+              AI agents help me write and test code. I decide how the software
+              should be put together, review the changes, and check that they
+              work before people start using them.
             </p>
             <p>
-              That ownership includes CI/CD and the ongoing work of keeping the
-              platform running for the people using it.
+              I also maintain the automated build and release process (CI/CD)
+              and fix problems when they come up.
             </p>
           </div>
         </div>

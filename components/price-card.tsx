@@ -35,7 +35,7 @@ export function PriceCard({
         ))}
       </ul>
       <p className="pricing-fit">
-        <strong>A fit for</strong>
+        <strong>Good for</strong>
         {ideal}.
       </p>
     </article>

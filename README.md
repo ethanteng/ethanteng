@@ -1,6 +1,6 @@
 [Ethan Teng — Founder & Engineer](https://ethanteng.com)
 
-Personal and business website for Ethan Teng: founder and builder of HelloPorch, Uncloud, and Ask Linc, Engineering Lead / Founding Engineer at Navi Nurses, and the person behind Ethan Teng Consulting LLC. The default homepage is personal: the Product Studio layout, with HelloPorch, Uncloud, and Ask Linc beside the founder introduction, followed by Navi Nurses and career background. A persistent Personal / Consulting switch opens the dedicated business side.
+Personal and business website for Ethan Teng: founder and builder of HelloPorch, Uncloud, and Ask Linc, Engineering Lead / Founding Engineer at Navi Nurses, and the person behind Ethan Teng Consulting LLC. The default homepage is personal: a personal introduction and illustration, followed by HelloPorch, Uncloud, and Ask Linc, followed by Navi Nurses and career background. A persistent Personal / Consulting switch opens the dedicated business side.
 
 ## Development
 
@@ -32,7 +32,7 @@ npm run build
 - `lib/site.ts`: business identity, contact links, original services and prices, add-ons, historical case studies, and selected collaborations.
 - `lib/site-mode.ts`: URL-based mode selection, each mode’s home, and its primary navigation. No saved browser preference overrides the personal landing page.
 - `app/globals.css`: responsive layout, color tokens, typography, focus states, reduced motion, and print styles.
-- `components/work-showcase.tsx`: compact index of HelloPorch, Uncloud, and Ask Linc. Shared messaging, status labels, and image paths come from `PRODUCTS` in `lib/experience.ts`. `NAVI_NURSES` is a separate engineering role; `CURRENT_WORK` combines them for About and both resumes.
+- `components/work-showcase.tsx`: HelloPorch’s story and website capture, followed by Uncloud and Ask Linc. Shared messaging, status labels, and image paths come from `PRODUCTS` in `lib/experience.ts`. `NAVI_NURSES` is a separate engineering role; `CURRENT_WORK` combines them for About and both resumes.
 - `public/work/*-studio.jpg`: fresh public homepage captures from HelloPorch, Uncloud, and Ask Linc on December 5, 2026. These show public websites, not private application screens. Refresh these and status/pricing labels when the products change.
 - `components/github-activity.tsx`: GitHub contributions, now on About below the personal story. Loading this server component is isolated with Suspense; it is no longer on the homepage.
 - `components/navbar.tsx`: an always-visible Personal / Consulting segmented switch and navigation for the active mode.
@@ -43,15 +43,19 @@ npm run build
 - `app/layout.tsx`: site metadata, illustrated portrait for sharing, navigation, footer, and analytics.
 - `components/resume-pdf.tsx`: two-page resume, served by `/api/generate-resume`.
 
-The homepage leads with “Three products. One builder.” and a short introduction. Compact product cards have one website link each; per-product GitHub links live on About. The supplied illustration stays on About and in sharing metadata. Product screenshots replace the older teaser embeds in the compact layout. The design follows the visitor’s light/dark preference, using cool neutrals and blue accents, with no theme JavaScript or saved preference. Print uses light colors.
+The homepage opens with “Hi, I’m Ethan. I build software.” beside the supplied illustration. HelloPorch leads with the story about Ethan’s mom. Uncloud and Ask Linc follow with simple descriptions and larger website screenshots. Navi Nurses has a short introduction, with the stack and AI workflow in an optional details section. Career results live on About and the resume rather than in a homepage metrics grid.
 
-Personal navigation retains Work, About, Astrophotography, and Contact. The persistent Personal / Consulting switch uses regular links, so Back, refresh, direct visits, and no-JavaScript browsing preserve URL-based mode. Consulting keeps its original prices, deliverables, add-ons, and project inquiry flow. No runtime dependencies or environment variables were added. Contact uses direct email and the existing Calendly booking link.
+The site uses warm ivory, muted green, and system serif headings. The light palette is consistent across device preferences; there is no theme toggle or theme JavaScript. The supplied illustration appears on Home, About, and in sharing metadata. Per-product repository links and GitHub activity remain on About.
+
+Copy across the personal and consulting pages uses plain language. Service names are “Product & growth review,” “Ongoing product & growth help,” and “Part-time Head of Growth”; original prices, hours, and deliverables are retained. Historical metrics and role titles are unchanged. Technical terms remain where they help describe the work.
+
+Personal navigation retains Work, About, Astrophotography, and Contact. The Personal / Consulting switch uses regular links, preserving mode through Back, refresh, direct visits, and no-JavaScript browsing. No runtime dependencies or environment variables were added. Contact uses direct email and the existing Calendly booking link.
 
 ## Routes
 
 - `/`: personal landing page with HelloPorch first, current work, and earlier career highlights
 - `/about`: background, current roles, repository links, illustration, and GitHub activity
-- `/approach`: product judgment, technical ownership, and AI-agent-orchestrated delivery
+- `/approach`: how Ethan builds software, checks AI work, and maintains it after launch
 - `/resume`: current and previous experience, plus PDF download
 - `/results`: retained historical case studies with expandable detail
 - `/contact`: personal inquiries by email or scheduling

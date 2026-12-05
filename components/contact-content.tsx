@@ -29,12 +29,12 @@ export function ContactContent({
           </a>
           <p>
             {consulting
-              ? "A little context helps: your goals, your team, and your timeline. If you have an engagement in mind, include that too."
-              : "I’m interested in the products people are building and the problems they’re trying to solve."}
+              ? "Tell me what you need help with and when. If you have a budget in mind, that’s useful too."
+              : "Questions, ideas, or just a hello are all welcome."}
           </p>
         </div>
         <div>
-          <h2>Prefer a conversation?</h2>
+          <h2>Rather talk?</h2>
           <p>Use my calendar to find a time for a 30-minute call.</p>
           <a href={SITE.calendly} className="action-link">
             Find a time <ArrowUpRight aria-hidden="true" />

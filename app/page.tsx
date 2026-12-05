@@ -1,59 +1,65 @@
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { WorkShowcase } from "@/components/work-showcase";
-import { CAREER, NAVI_NURSES } from "@/lib/experience";
+import { NAVI_NURSES } from "@/lib/experience";
 
 export default function HomePage() {
   return (
     <>
-      <div className="wrap studio-intro">
-        <section className="studio-hero" aria-labelledby="hero-heading">
-          <p className="eyebrow subtle">Founder &amp; engineer</p>
+      <section className="wrap home-intro" aria-labelledby="hero-heading">
+        <div className="home-greeting">
           <h1 id="hero-heading">
-            Three products.<br /><span>One builder.</span>
+            Hi, I’m Ethan.<br />
+            <em>I build software.</em>
           </h1>
-          <p className="studio-introduction">
-            I’m Ethan. I design, build, and run HelloPorch, Uncloud, and Ask Linc.
+          <p className="home-introduction">
+            I’m the founder of HelloPorch, Uncloud, and Ask Linc.
+            I also lead engineering at Navi Nurses.
           </p>
-          <div className="studio-ownership">
-            <p>Product decisions → working software</p>
-            <p>Architecture → production</p>
-          </div>
-        </section>
-        <WorkShowcase />
-      </div>
+        </div>
+        <Image
+          src="/ethan-illustration.png"
+          alt="Illustration of Ethan"
+          width={1086}
+          height={1448}
+          sizes="(max-width: 600px) 88px, (max-width: 900px) 176px, 240px"
+          className="home-portrait"
+          priority
+        />
+      </section>
+      <WorkShowcase />
       <section
         id="navi-nurses"
-        className="wrap studio-leadership"
+        className="wrap home-navi"
         aria-labelledby="navi-heading"
         data-reveal
       >
         <div>
-          <p className="eyebrow subtle">Engineering leadership</p>
+          <p className="eyebrow subtle">Alongside my own projects</p>
           <h2 id="navi-heading">{NAVI_NURSES.company}</h2>
-          <p className="studio-leadership-role">{NAVI_NURSES.role}</p>
+          <p className="home-role">{NAVI_NURSES.role}</p>
         </div>
         <div>
           <p>{NAVI_NURSES.contribution}</p>
-          <p className="studio-stack">
-            .NET / XAF · React · React Native · Chat · Azure · CI/CD
-          </p>
+          <details className="home-technical">
+            <summary>The technical details</summary>
+            <p>
+              .NET / XAF APIs, React, React Native, chat, Azure, and CI/CD.
+              I use AI agents to help write and test code, and I’m responsible
+              for the architecture, review, releases, and keeping it all running.
+            </p>
+          </details>
           <a href={NAVI_NURSES.url} className="text-link">
             navinurses.com <ArrowUpRight aria-hidden="true" />
           </a>
         </div>
       </section>
-      <section className="wrap studio-career" aria-labelledby="career-heading">
-        <h2 id="career-heading" className="eyebrow subtle">Before the products</h2>
-        <div className="career-grid">
-          {CAREER.map((job, index) => (
-            <article key={job.company} className="career-item" data-reveal data-reveal-delay={index}>
-              <h3>{job.company}</h3>
-              <p className="career-role">{job.role}</p>
-              <strong className="career-result">{job.result}</strong>
-              <p>{job.resultLabel}</p>
-            </article>
-          ))}
-        </div>
+      <section className="wrap home-earlier" aria-labelledby="career-heading" data-reveal>
+        <h2 id="career-heading">Before this</h2>
+        <p>
+          I worked on product and growth at meez, Postman, Recurly,
+          and Braintree/PayPal.
+        </p>
       </section>
     </>
   );

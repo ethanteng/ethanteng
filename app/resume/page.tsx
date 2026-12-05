@@ -14,8 +14,8 @@ export default function ResumePage() {
   return (
     <>
       <PageIntro label="Resume" title="Ethan Teng">
-        Founder &amp; Engineering Lead. Product and growth experience, with
-        hands-on ownership from architecture to production.
+        Founder &amp; Engineering Lead. I design, build, and maintain software,
+        with earlier experience in product and growth.
       </PageIntro>
       <div className="wrap content-section max-w-4xl">
         <div className="resume-heading">
@@ -82,10 +82,10 @@ export default function ResumePage() {
           <p className="subtle">B.S. in Computer Science</p>
         </section>
         <section className="resume-block">
-          <h2 className="eyebrow subtle mb-4">Technical &amp; product scope</h2>
+          <h2 className="eyebrow subtle mb-4">Tools and experience</h2>
           <p className="subtle">
             .NET / XAF APIs · React · React Native · Chat · Azure · CI/CD ·
-            AI-agent-orchestrated delivery · SQL &amp; analytics · Product
+            AI coding agents · SQL &amp; analytics · Product
             strategy · Onboarding &amp; pricing · Experimentation
           </p>
         </section>

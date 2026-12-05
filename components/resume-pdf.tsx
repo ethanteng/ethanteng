@@ -14,46 +14,46 @@ const styles = StyleSheet.create({
     padding: 40,
     fontSize: 10,
     fontFamily: "Helvetica",
-    color: "#15212b",
+    color: "#30372e",
     backgroundColor: "#ffffff",
   },
   header: {
     paddingBottom: 14,
     marginBottom: 16,
     borderBottomWidth: 1,
-    borderBottomColor: "#d9dfe6",
+    borderBottomColor: "#dbdcd0",
   },
   name: { fontSize: 28, fontWeight: "bold", marginBottom: 4 },
-  subtitle: { fontSize: 12, color: "#214acb", marginBottom: 7 },
-  contact: { fontSize: 9, color: "#56636f", textDecoration: "none" },
+  subtitle: { fontSize: 12, color: "#49664a", marginBottom: 7 },
+  contact: { fontSize: 9, color: "#62665c", textDecoration: "none" },
   heading: {
     fontSize: 10,
     fontWeight: "bold",
     letterSpacing: 1,
     textTransform: "uppercase",
-    color: "#214acb",
+    color: "#49664a",
     marginTop: 13,
     marginBottom: 10,
   },
   job: { marginBottom: 14 },
   company: { fontSize: 12, fontWeight: "bold" },
   role: { fontSize: 10, marginBottom: 3 },
-  dates: { fontSize: 9, color: "#56636f", marginBottom: 5 },
+  dates: { fontSize: 9, color: "#62665c", marginBottom: 5 },
   bullet: {
     fontSize: 9,
-    color: "#465461",
+    color: "#62665c",
     paddingLeft: 8,
     marginBottom: 4,
     lineHeight: 1.5,
   },
-  text: { fontSize: 9, color: "#465461", lineHeight: 1.5 },
+  text: { fontSize: 9, color: "#62665c", lineHeight: 1.5 },
   footer: {
     position: "absolute",
     bottom: 22,
     left: 40,
     right: 40,
     fontSize: 8,
-    color: "#56636f",
+    color: "#62665c",
     textAlign: "right",
   },
 });
@@ -75,8 +75,8 @@ export function ResumePDF() {
           <Text style={styles.contact}>{SITE.phone} | ethanteng.com</Text>
         </View>
         <Text style={styles.text}>
-          Product and growth experience, with hands-on ownership from
-          architecture to production.
+          I design, build, and maintain software, with earlier experience
+          in product and growth.
         </Text>
         <Text style={styles.heading}>Current work</Text>
         {CURRENT_WORK.map((job) => (
@@ -94,10 +94,10 @@ export function ResumePDF() {
         <Text style={styles.heading}>Education</Text>
         <Text style={styles.company}>Stanford University</Text>
         <Text style={styles.text}>B.S. in Computer Science</Text>
-        <Text style={styles.heading}>Technical & product scope</Text>
+        <Text style={styles.heading}>Tools and experience</Text>
         <Text style={styles.text}>
           .NET / XAF APIs · React · React Native · Chat · Azure · CI/CD ·
-          AI-agent-orchestrated delivery · SQL & analytics · Product strategy ·
+          AI coding agents · SQL & analytics · Product strategy ·
           Onboarding & pricing · Experimentation
         </Text>
         <Text
