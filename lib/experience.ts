@@ -1,84 +1,87 @@
-// Current roles are undated until start dates are supplied. Prior dates and
-// achievements are retained from the existing resume and case studies.
-// Product messaging checked against each official website on October 26, 2026.
-// Contribution details retain the existing resume scope and supplied role titles.
-export const CURRENT_WORK = [
+// Current roles are undated until start dates are supplied.
+// Product messaging checked against the live official sites on December 5, 2026.
+// See README for sources; contribution scope retains supplied roles and stack.
+export const PRODUCTS = [
   {
     id: "helloporch",
     company: "HelloPorch",
     role: "Founder / Builder",
-    url: "https://helloporch.store",
+    url: "https://helloporch.store/",
     category: "Accessible communication",
-    summary: "One-button video calling for staying close to family.",
-    social: {
-      github: "https://github.com/ethanteng/helloporch",
-    },
-    description:
-      "A tablet and large-button keypad for people with dementia, Parkinson’s, or limited dexterity. Each button represents a loved one; one press starts a video call. Early units are in development, with a waitlist open.",
-    contribution:
-      "I’m the founder and builder, shaping the product and building the experience from the keypad to the family video call.",
+    status: "Family pilot",
+    summary: "Video calls for people who struggle with phones.",
+    cardDescription: "An app for your tablet, paired with familiar big buttons. One press brings family closer.",
+    description: "A video-calling app for people who struggle with phones. Porch runs on a family’s compatible iPad or Android tablet, connected to a familiar big-button phone. Families can join the pilot; a custom keypad is planned for later.",
+    contribution: "I started HelloPorch because my mom could no longer reliably use her phone. I own the product and engineering, from the simple calling controls to the family’s mobile experience.",
     bullets: [
-      "Founded HelloPorch to make family video calls simpler for people with dementia, Parkinson’s, or limited dexterity.",
-      "Own product development across the tablet, large-button keypad, and family calling experience.",
+      "Founded HelloPorch to make family video calls easier for people with dementia, Parkinson’s, or limited dexterity.",
+      "Build the tablet app and family calling experience, using existing tablets and familiar big-button phones."
     ],
-  },
-  {
-    id: "ask-linc",
-    company: "Ask Linc",
-    role: "Founder / Builder",
-    url: "https://asklinc.com",
-    category: "Financial planning · AI",
-    summary: "Ask a financial question. Explore the plan behind the answer.",
     social: {
-      github: "https://github.com/ethanteng/finsight",
+      github: "https://github.com/ethanteng/helloporch"
     },
-    description:
-      "AI financial planning that brings connected accounts and personal questions together. Linc runs the numbers, compares what-if scenarios, and shows the inputs, assumptions, calculations, and sources behind a plan.",
-    contribution:
-      "I founded and built Ask Linc, owning the product and engineering from account connections to the conversational planning experience.",
-    bullets: [
-      "Own product and engineering for a conversational financial planning product.",
-      "Bring account data, scenario analysis, and explainable calculations into one experience.",
-    ],
+    preview: "/work/helloporch-studio.jpg"
   },
   {
     id: "uncloud",
     company: "Uncloud",
     role: "Founder / Builder",
     url: "https://www.uncloud.life/",
-    category: "Personal cloud · Early access",
-    summary: "Cloud storage on a computer you already own.",
-    social: {
-      github: "https://github.com/ethanteng/homebase",
-    },
-    description:
-      "A personal cloud for households that want to move files off subscription storage and onto their own hardware. Separate accounts, file migration, and remote access bring cloud convenience to storage they control. Available for early-access reservations.",
-    contribution:
-      "I founded Uncloud and build the product: ASP.NET Core, React/TypeScript, SQLite, and integrations for file migration, device sync, and remote access.",
+    category: "Household cloud",
+    status: "Mac · $99 once",
+    summary: "Your files, passwords, and email. On your own Mac.",
+    cardDescription: "Private storage for your household, on hardware you own. One purchase for the core app.",
+    description: "Files, passwords, and email for your household, kept on your own Mac and accessible from your devices. Private accounts, imports, and remote access without server setup. The core app costs $99 once; offsite backup is an optional add-on.",
+    contribution: "I founded Uncloud and own its product and engineering, from bringing existing data over to private household access and everyday use.",
     bullets: [
-      "Own product and engineering for a household personal cloud on existing hardware.",
-      "Build with ASP.NET Core, React/TypeScript, and SQLite, including separate accounts and file imports.",
-      "Integrate Syncthing for device sync and an optional Tailscale-based tunnel for remote access.",
+      "Own product and engineering for household files, passwords, and email on existing Mac hardware.",
+      "Build with ASP.NET Core, React/TypeScript, and SQLite, including private accounts, imports, and remote access."
     ],
+    social: {
+      github: "https://github.com/ethanteng/homebase"
+    },
+    preview: "/work/uncloud-studio.jpg"
   },
   {
-    id: "navi-nurses",
-    company: "Navi Nurses",
-    role: "Engineering Lead / Founding Engineer",
-    url: "https://navinurses.com",
-    category: "In-home nursing & caregiving",
-    summary: "The technology supporting nurse-led care at home.",
-    description:
-      "Navi Nurses provides private duty nursing and caregiving at home in the Phoenix area. Its team builds care around each person, from post-surgery recovery and complex medical needs to everyday assistance.",
-    contribution:
-      "As Engineering Lead / Founding Engineer, I own the platform behind care delivery: APIs, web and mobile apps, chat, infrastructure, releases, and production reliability.",
+    id: "ask-linc",
+    company: "Ask Linc",
+    role: "Founder / Builder",
+    url: "https://asklinc.com/",
+    category: "Financial planning · AI",
+    status: "Financial planning",
+    summary: "AI explains the plan. A calculation engine does the math.",
+    cardDescription: "Connect your finances, compare what-ifs, and see the inputs and assumptions behind the answer.",
+    description: "Ask a financial question and explore a plan built around your accounts. A calculation engine runs the numbers; AI explains the results. Compare scenarios and inspect the inputs, assumptions, calculations, and sources behind the plan.",
+    contribution: "I founded and built Ask Linc, owning the product and engineering from account connections and cash-flow forecasts to the conversational planning experience.",
     bullets: [
-      "Own .NET / XAF APIs, React web, React Native mobile applications, and chat for the platform supporting care teams.",
-      "Run Azure infrastructure and CI/CD, with responsibility for releases and production reliability.",
-      "Orchestrate AI agents across delivery, retaining ownership of architecture, review, and production outcomes.",
+      "Own product and engineering for conversational financial planning with connected account data.",
+      "Separate financial calculations from AI explanations, with inspectable inputs, assumptions, and scenario analysis."
     ],
-  },
+    social: {
+      github: "https://github.com/ethanteng/finsight"
+    },
+    preview: "/work/ask-linc-studio.jpg"
+  }
 ];
+
+export const NAVI_NURSES = {
+  social: undefined,
+  id: "navi-nurses",
+  company: "Navi Nurses",
+  role: "Engineering Lead / Founding Engineer",
+  url: "https://navinurses.com",
+  category: "In-home nursing & caregiving",
+  summary: "The technology behind care delivery.",
+  description: "Navi Nurses provides private duty nursing and caregiving at home in the Phoenix area. Its team builds care around each person, from post-surgery recovery and complex medical needs to everyday assistance.",
+  contribution: "I own the platform behind care delivery, from APIs and mobile apps to architecture, releases, and production reliability. I use AI agents across delivery and stay responsible for the result.",
+  bullets: [
+    "Own .NET / XAF APIs, React web, React Native mobile applications, and chat for the platform supporting care teams.",
+    "Run Azure infrastructure and CI/CD, with responsibility for releases and production reliability.",
+    "Orchestrate AI agents across delivery, retaining ownership of architecture, review, and production outcomes."
+  ]
+};
+
+export const CURRENT_WORK = [...PRODUCTS, NAVI_NURSES];
 
 export const CAREER = [
   {

@@ -1,51 +1,58 @@
-import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
 import { WorkShowcase } from "@/components/work-showcase";
-import { CAREER } from "@/lib/experience";
+import { CAREER, NAVI_NURSES } from "@/lib/experience";
 
 export default function HomePage() {
   return (
     <>
-      <section className="wrap hero" aria-labelledby="hero-heading">
-        <p className="eyebrow">Ethan Teng</p>
-        <h1 id="hero-heading">
-          Founder of <span>HelloPorch.</span>
-        </h1>
-        <p className="hero-tagline">One-button video calling. Closer to family.</p>
-        <Image
-          src="/ethan-illustration.png"
-          alt="Illustrated portrait of Ethan Teng"
-          width={1086}
-          height={1448}
-          sizes="(max-width: 700px) 64px, (max-width: 1100px) 144px, 176px"
-          className="hero-portrait"
-          priority
-        />
-      </section>
-      <WorkShowcase />
-      <section className="career-section" aria-labelledby="career-heading">
-        <div className="wrap">
-          <div className="section-heading">
-            <h2 id="career-heading">Experience behind the work</h2>
-          </div>
-          <p className="career-intro">
-            Before building these products, I worked on onboarding, pricing,
-            payments, and growth. That experience still shapes how I build.
+      <div className="wrap studio-intro">
+        <section className="studio-hero" aria-labelledby="hero-heading">
+          <p className="eyebrow subtle">Founder &amp; engineer</p>
+          <h1 id="hero-heading">
+            Three products.<br /><span>One builder.</span>
+          </h1>
+          <p className="studio-introduction">
+            I’m Ethan. I design, build, and run HelloPorch, Uncloud, and Ask Linc.
           </p>
-          <div className="career-grid">
-            {CAREER.map((job, index) => (
-              <article
-                key={job.company}
-                className="career-item"
-                data-reveal
-                data-reveal-delay={index}
-              >
-                <h3>{job.company}</h3>
-                <p className="career-role">{job.role}</p>
-                <strong className="career-result">{job.result}</strong>
-                <p>{job.resultLabel}</p>
-              </article>
-            ))}
+          <div className="studio-ownership">
+            <p>Product decisions → working software</p>
+            <p>Architecture → production</p>
           </div>
+        </section>
+        <WorkShowcase />
+      </div>
+      <section
+        id="navi-nurses"
+        className="wrap studio-leadership"
+        aria-labelledby="navi-heading"
+        data-reveal
+      >
+        <div>
+          <p className="eyebrow subtle">Engineering leadership</p>
+          <h2 id="navi-heading">{NAVI_NURSES.company}</h2>
+          <p className="studio-leadership-role">{NAVI_NURSES.role}</p>
+        </div>
+        <div>
+          <p>{NAVI_NURSES.contribution}</p>
+          <p className="studio-stack">
+            .NET / XAF · React · React Native · Chat · Azure · CI/CD
+          </p>
+          <a href={NAVI_NURSES.url} className="text-link">
+            navinurses.com <ArrowUpRight aria-hidden="true" />
+          </a>
+        </div>
+      </section>
+      <section className="wrap studio-career" aria-labelledby="career-heading">
+        <h2 id="career-heading" className="eyebrow subtle">Before the products</h2>
+        <div className="career-grid">
+          {CAREER.map((job, index) => (
+            <article key={job.company} className="career-item" data-reveal data-reveal-delay={index}>
+              <h3>{job.company}</h3>
+              <p className="career-role">{job.role}</p>
+              <strong className="career-result">{job.result}</strong>
+              <p>{job.resultLabel}</p>
+            </article>
+          ))}
         </div>
       </section>
     </>

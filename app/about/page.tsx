@@ -1,15 +1,18 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PageIntro } from "@/components/page-intro";
 import { CURRENT_WORK, CAREER } from "@/lib/experience";
+import { GitHubActivity } from "@/components/github-activity";
+import { BrandLinks } from "@/components/brand-icons";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Ethan Teng: founder and builder of HelloPorch, Ask Linc, and Uncloud; Engineering Lead / Founding Engineer at Navi Nurses; and the person behind Ethan Teng Consulting LLC.",
+    "Ethan Teng: founder and builder of HelloPorch, Uncloud, and Ask Linc; Engineering Lead / Founding Engineer at Navi Nurses; and the person behind Ethan Teng Consulting LLC.",
 };
 
 export default function AboutPage() {
@@ -38,12 +41,24 @@ export default function AboutPage() {
         <div className="about-copy">
           <h2>I like being close to the work.</h2>
           <p>
-            I’m Ethan, founder and builder of HelloPorch, a simpler way for
-            people with dementia, Parkinson’s, or limited dexterity to video
-            call family. I also founded and built Ask Linc for financial
-            planning and Uncloud for personal cloud storage. At Navi Nurses,
-            I’m the Engineering Lead / Founding Engineer, building the
-            technology that supports nursing and caregiving at home.
+            I’m Ethan. I design, build, and run HelloPorch, Uncloud, and Ask Linc.
+            I stay close to the product decisions and the code, and keep owning
+            the work after it ships.
+          </p>
+          <p>
+            I started HelloPorch because my mom couldn’t reliably use her phone
+            anymore. It’s an app that pairs a family’s tablet with a familiar
+            big-button phone, so calling someone doesn’t mean navigating a touchscreen.
+          </p>
+          <p>
+            Uncloud brings household files, passwords, and email onto a Mac people
+            already own. Ask Linc turns financial questions into plans, with a
+            calculation engine doing the math and AI explaining the results.
+          </p>
+          <p>
+            At Navi Nurses, I’m the Engineering Lead / Founding Engineer. I own
+            the platform behind nursing and caregiving at home, from APIs and
+            mobile apps to infrastructure, releases, and production reliability.
           </p>
           <p>
             My work spans the full stack: product decisions, APIs, web and
@@ -73,14 +88,22 @@ export default function AboutPage() {
           <div className="about-note">
             <strong>Currently</strong>
             {CURRENT_WORK.map((work) => (
-              <p key={work.id}>
-                <strong>{work.company}</strong>
-                <span>{work.role}</span>
-              </p>
+              <div className="about-current-work" key={work.id}>
+                <div>
+                  <strong>{work.company}</strong>
+                  <span>{work.role}</span>
+                </div>
+                {work.social && (
+                  <BrandLinks links={work.social} owner={work.company} className="brand-links" />
+                )}
+              </div>
             ))}
           </div>
         </div>
       </section>
+      <div className="wrap activity-section">
+        <Suspense fallback={null}><GitHubActivity /></Suspense>
+      </div>
       <section className="career-section">
         <div className="wrap">
           <div className="section-heading">
