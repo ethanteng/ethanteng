@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Resume",
   description:
-    "Ethan Teng’s experience as founder and builder of HelloPorch, Ask Linc, and Uncloud, Engineering Lead / Founding Engineer at Navi Nurses, and product and growth leader.",
+    "Ethan Teng’s experience as founder and builder of HelloPorch, Uncloud, and Ask Linc, Engineering Lead / Founding Engineer at Navi Nurses, and product and growth leader.",
 };
 
 export default function ResumePage() {

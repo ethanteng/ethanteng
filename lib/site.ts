@@ -1,8 +1,8 @@
 export const SITE = {
   name: 'Ethan Teng',
   company: 'Ethan Teng Consulting LLC',
-  title: 'HelloPorch Founder & Builder',
-  description: 'Founder and builder of HelloPorch, one-button video calling for families, plus Ask Linc and Uncloud. Engineering Lead / Founding Engineer at Navi Nurses.',
+  title: 'Founder & Engineer',
+  description: 'I design, build, and run HelloPorch, Uncloud, and Ask Linc. Founder and engineer, with full-stack ownership at Navi Nurses. Product, engineering, and growth consulting.',
   email: 'ethan@ethanteng.com',
   phone: '415-867-6937',
   social: { github: 'https://github.com/ethanteng', linkedin: 'https://www.linkedin.com/in/ethanteng' },
@@ -262,7 +262,7 @@ export const CASE_STUDIES = [
 ];
 
 export const ABOUT = {
-  bio: `I’m the founder and builder of HelloPorch, Ask Linc, and Uncloud, and the Engineering Lead / Founding Engineer at Navi Nurses. I build products, own the technical stack, and stay responsible for what happens in production. Before this, I led product and growth work at meez, Postman, Recurly, and Braintree/PayPal. I studied computer science at Stanford.`,
+  bio: `I’m the founder and builder of HelloPorch, Uncloud, and Ask Linc, and the Engineering Lead / Founding Engineer at Navi Nurses. I build products, own the technical stack, and stay responsible for what happens in production. Before this, I led product and growth work at meez, Postman, Recurly, and Braintree/PayPal. I studied computer science at Stanford.`,
   bestAt: [
     'Designing onboarding flows that convert signups into activated users',
     'Building behavioral segmentation and lifecycle campaigns',
