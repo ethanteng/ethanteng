@@ -9,11 +9,11 @@ import { ADHOC, ADDONS, OFFERS, SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Consulting — Services & Pricing",
   description:
-    "Ethan Teng Consulting LLC: product, engineering, and growth consulting. $3,000 audits, $10,000/month build-outs, fractional leadership, and $250/hour advice.",
+    "Work with Ethan Teng on software, signup, pricing, and growth. $3,000 reviews, $10,000/month ongoing help, part-time leadership, and $250/hour advice.",
   openGraph: {
     title: "Ethan Teng Consulting LLC — Services & Pricing",
     description:
-      "Product, engineering, and growth consulting. Clear services, pricing, and hands-on delivery.",
+      "Help building software, improving your product, and understanding how people use it. Work directly with Ethan.",
     url: "/services",
     images: ["/ethan-illustration.png"],
   },
@@ -21,46 +21,46 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Ethan Teng Consulting LLC — Services & Pricing",
     description:
-      "Product, engineering, and growth consulting. Clear services, pricing, and hands-on delivery.",
+      "Help building software, improving your product, and understanding how people use it. Work directly with Ethan.",
     images: ["/ethan-illustration.png"],
   },
 };
 
 const areas = [
   {
-    title: "Product & engineering",
-    text: "Turn a problem into a working product. Connect product decisions, APIs, web and mobile apps, infrastructure, and delivery.",
+    title: "Build software",
+    text: "I can help work out what to build, write the code, and get it running. That includes web and mobile apps, APIs, and servers.",
   },
   {
-    title: "Onboarding & growth",
-    text: "Help people reach value sooner. Improve onboarding, pricing, lifecycle campaigns, and the path from signup to paying customer.",
+    title: "Help people get started",
+    text: "If people sign up but don’t stick around, I can help figure out why. We can improve setup, pricing, customer emails, and the product itself.",
   },
   {
-    title: "Analytics & leadership",
-    text: "Understand where growth breaks down. Build useful measurement, prioritize experiments, and give your team a clear plan.",
+    title: "Make sense of the numbers",
+    text: "I can set up tracking, build dashboards, and help your team decide what to try next. I can also coach or lead the people doing that work.",
   },
 ];
 const steps = [
   {
     title: "Understand the problem",
-    text: "We look at your product, team, and goals, then identify the work that matters most.",
+    text: "We talk about what’s happening, look at the product, and decide where I can help.",
   },
   {
-    title: "Agree on the scope",
-    text: "We choose an engagement, define deliverables, and agree on the fee and timeline before starting.",
+    title: "Agree on the work",
+    text: "We write down what I’ll do, when it’ll be done, and what it will cost before starting.",
   },
   {
-    title: "Build and measure",
-    text: "I work hands-on with your team, share progress, and use the results to decide what comes next.",
+    title: "Get to work",
+    text: "I work directly with your team, share what’s changing, and check whether it’s helping.",
   },
 ];
 
 export default function ServicesPage() {
   return (
     <>
-      <PageIntro label={SITE.company} title="Product, engineering, and growth.">
-        Work directly with me to solve a specific problem, build the systems
-        behind growth, or add experienced leadership to your team.
+      <PageIntro label={SITE.company} title="Let’s work on your product.">
+        I can help you build software, make it easier to use, or figure out
+        why people aren’t sticking around. You’ll work directly with me.
       </PageIntro>
       <ConsultingNav current="/services" />
       <section
@@ -89,7 +89,7 @@ export default function ServicesPage() {
             <h2 id="pricing-heading">Services &amp; pricing</h2>
           </div>
           <p className="section-description">
-            Three ways to work together on product-led growth.
+            A one-time review, ongoing help, or a part-time role on your team.
           </p>
           <div className="pricing-grid">
             {OFFERS.map((offer) => (
@@ -98,22 +98,22 @@ export default function ServicesPage() {
           </div>
           <div className="additional-services">
             <article data-reveal>
-              <h3>Ad-hoc consulting</h3>
+              <h3>Help by the hour</h3>
               <p className="additional-price">{ADHOC.rate}</p>
               <p>{ADHOC.note}.</p>
             </article>
             <article data-reveal>
               <h3>Product &amp; engineering projects</h3>
-              <p className="additional-price">Custom scope</p>
+              <p className="additional-price">Priced for the project</p>
               <p>
-                Product planning, full-stack development, and technical
-                leadership. We’ll agree on the scope and fee before starting.
+                Planning and building web or mobile apps, APIs, and the
+                systems behind them. We’ll agree on the work and fee first.
               </p>
             </article>
           </div>
           <div className="addons" data-reveal>
-            <h3>Add-ons</h3>
-            <p>Scoped alongside an engagement:</p>
+            <h3>Other things I can help with</h3>
+            <p>We can include these in a project:</p>
             <ul>
               {ADDONS.map((addon) => (
                 <li key={addon}>{addon}</li>
@@ -144,8 +144,7 @@ export default function ServicesPage() {
           <div>
             <h2>Tell me what you’re working on.</h2>
             <p>
-              We’ll work out whether I can help and which engagement makes
-              sense.
+              Send me a little about the project and where you’re stuck.
             </p>
           </div>
           <Link href="/services/contact" className="action-link">

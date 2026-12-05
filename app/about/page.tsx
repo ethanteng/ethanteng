@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <PageIntro label="About me" title="A builder with a product background.">
-        I connect the product decisions, the engineering work, and the business
-        behind them.
+      <PageIntro label="About me" title="A little more about me.">
+        I’m a software engineer and founder. I like working on the idea
+        and writing the code.
       </PageIntro>
       <section className="wrap content-section about-grid">
         <div>
@@ -39,43 +39,35 @@ export default function AboutPage() {
           </div>
         </div>
         <div className="about-copy">
-          <h2>I like being close to the work.</h2>
-          <p>
-            I’m Ethan. I design, build, and run HelloPorch, Uncloud, and Ask Linc.
-            I stay close to the product decisions and the code, and keep owning
-            the work after it ships.
-          </p>
+          <h2>Why I’m building these.</h2>
           <p>
             I started HelloPorch because my mom couldn’t reliably use her phone
             anymore. It’s an app that pairs a family’s tablet with a familiar
             big-button phone, so calling someone doesn’t mean navigating a touchscreen.
           </p>
           <p>
-            Uncloud brings household files, passwords, and email onto a Mac people
-            already own. Ask Linc turns financial questions into plans, with a
-            calculation engine doing the math and AI explaining the results.
+            I also built Uncloud, which keeps a household’s files, passwords,
+            and email on their own Mac. And Ask Linc, where people can ask
+            questions about their money and try out different plans. A calculation
+            engine does the math; AI explains what the numbers mean.
           </p>
           <p>
-            At Navi Nurses, I’m the Engineering Lead / Founding Engineer. I own
-            the platform behind nursing and caregiving at home, from APIs and
-            mobile apps to infrastructure, releases, and production reliability.
+            At Navi Nurses, I’m the Engineering Lead / Founding Engineer. I build
+            and maintain the software the team uses to arrange care at home:
+            the web and mobile apps, APIs, chat, and servers.
           </p>
           <p>
-            My work spans the full stack: product decisions, APIs, web and
-            mobile applications, infrastructure, and production. I use AI agents
-            as part of the delivery workflow and take responsibility for the
-            result.
+            I use AI agents to help write and test code. I decide how the
+            systems fit together, review the work, and check each update before
+            it goes out. I’m also the person responsible for keeping it running.
           </p>
           <p>
-            I run {SITE.company}, working directly with founders and teams on
-            product development, engineering, and growth. I bring the same
-            hands-on approach to client work that I use in my own products.
+            Through {SITE.company}, I help other founders and teams build
+            software, improve their products, and understand how people use them.
           </p>
           <p>
             Earlier, I led product and growth work at meez, Postman, Recurly,
-            and Braintree/PayPal. That experience still shapes how I build:
-            understand what people need, make the path to value clearer, and
-            measure whether the product is working.
+            and Braintree/PayPal. I studied computer science at Stanford.
           </p>
           <div className="link-row">
             <Link href="/services" className="text-link">
@@ -107,7 +99,7 @@ export default function AboutPage() {
       <section className="career-section">
         <div className="wrap">
           <div className="section-heading">
-            <h2>The experience I bring with me.</h2>
+            <h2>Earlier work</h2>
           </div>
           <div className="career-grid">
             {CAREER.map((job) => (

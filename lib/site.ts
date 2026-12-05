@@ -2,7 +2,7 @@ export const SITE = {
   name: 'Ethan Teng',
   company: 'Ethan Teng Consulting LLC',
   title: 'Founder & Engineer',
-  description: 'I design, build, and run HelloPorch, Uncloud, and Ask Linc. Founder and engineer, with full-stack ownership at Navi Nurses. Product, engineering, and growth consulting.',
+  description: 'Hi, I’m Ethan. I build HelloPorch, Uncloud, and Ask Linc, and lead engineering at Navi Nurses. I also help other teams through Ethan Teng Consulting LLC.',
   email: 'ethan@ethanteng.com',
   phone: '415-867-6937',
   social: { github: 'https://github.com/ethanteng', linkedin: 'https://www.linkedin.com/in/ethanteng' },
@@ -13,65 +13,65 @@ export const SITE = {
 export const OFFERS = [
   {
     id: 'audit',
-    title: 'Quick Wins Audit',
-    summary: 'Find the biggest gaps in your funnel and leave with a clear plan.',
+    title: 'Product & growth review',
+    summary: 'I review how people find your product, get started, and keep using it. You get a list of what to fix first.',
     price: '$3,000',
     duration: '2 weeks',
-    format: 'Async + 1 live session',
+    format: 'Remote review + one call',
     bullets: [
-      'Funnel review: acquisition → activation → retention',
-      'Teardown of tours, onboarding, and in-app prompts',
-      '60-minute strategy session with prioritized plan',
-      'Written teardown + Loom walkthrough'
+      'Review of how people find, start using, and return to your product',
+      'Review of product tours, signup, and in-app messages',
+      '60-minute call to talk through what to do first',
+      'Written recommendations and a Loom video'
     ],
-    ideal: 'Early self-serve teams needing direction'
+    ideal: 'Early teams whose customers sign up on their own'
   },
   {
     id: 'buildout',
-    title: 'Growth Engine Build-out',
-    summary: 'Hands-on implementation across onboarding, lifecycle, and analytics.',
+    title: 'Ongoing product & growth help',
+    summary: 'I work with your team to improve signup, customer emails, and the data you use to make decisions.',
     price: '$10,000 / month',
     duration: '~20 hrs/week',
     bullets: [
-      'Onboarding & activation design (email, in-app, tours)',
-      'Behavioral tagging + lifecycle campaigns',
-      'Product data instrumentation + dashboards',
-      'Experimentation strategy + implementation',
-      'Weekly check-ins + async collaboration'
+      'Help getting new users started, through emails, in-app guidance, and tours',
+      'Customer groups and emails based on how people use the product',
+      'Tracking and dashboards for product use',
+      'Planning, running, and measuring experiments',
+      'Weekly check-ins and written updates between calls'
     ],
-    ideal: 'Lean PMF teams needing a hands-on operator'
+    ideal: 'Small teams with a product people want and more work than they can get to'
   },
   {
     id: 'fractional',
-    title: 'Fractional Head of Growth',
-    summary: 'Senior growth leadership for your team, roadmap, and next stage.',
+    title: 'Part-time Head of Growth',
+    summary: 'I help lead the team, decide what to work on, and hire or coach the people doing it.',
     price: 'Custom',
     bullets: [
-      'Cross-functional planning (Product, Marketing, Execs)',
-      'Team coaching & hiring support',
-      'Board/investor updates & roadmap alignment'
+      'Planning with your product, marketing, and leadership teams',
+      'Coaching the team and helping with hiring',
+      'Updates for your board and investors, and a shared plan for the team'
     ],
-    ideal: 'Post-Series A needing senior growth leadership'
+    ideal: 'Teams past Series A that need an experienced growth lead'
   }
 ];
 
 export const ADDONS = [
-  'Navattic tour design + implementation',
-  'Intercom setup or audit',
-  'Snowflake/Sigma dashboard builds',
-  'User segmentation & lifecycle logic',
-  'Onboarding/help-center content'
+  'Designing and building Navattic product tours',
+  'Setting up or reviewing Intercom',
+  'Building dashboards in Snowflake and Sigma',
+  'Grouping customers and setting up automated messages',
+  'Writing setup guides and help articles'
 ];
 
-export const ADHOC = { 
-  rate: '$250/hour', 
-  note: 'Tightly scoped projects, coaching, or second opinions' 
+export const ADHOC = {
+  rate: '$250/hour',
+  note: 'Small projects, coaching, or a second opinion'
 };
 
 export const HIGHLIGHTS = [
   {
     metric: '$0 → $1M+',
-    label: 'Self-serve ARR',
+    label: 'Annual recurring revenue',
     context: 'Under 2 years'
   },
   {
@@ -81,7 +81,7 @@ export const HIGHLIGHTS = [
   },
   {
     metric: '<1 day',
-    label: 'Time-to-value',
+    label: 'Time to get started',
     context: 'Down from 30 days'
   },
   {
@@ -91,12 +91,12 @@ export const HIGHLIGHTS = [
   },
   {
     metric: '$100M+',
-    label: 'Self-serve ARR',
+    label: 'Annual recurring revenue',
     context: 'Postman milestone'
   },
   {
     metric: '+50%',
-    label: 'PLG revenue growth',
+    label: 'Product-led revenue growth',
     context: 'Year-over-year'
   }
 ];
@@ -171,92 +171,92 @@ export const CASE_STUDIES = [
   {
     id: 'meez',
     company: 'meez',
-    title: '$0 → $1M+ Self-Serve ARR',
+    title: 'From $0 to $1M+ in yearly recurring revenue',
     role: 'VP Growth & Self-Serve',
     metrics: [
-      { label: 'Self-serve ARR', value: '$1M+', context: 'in under 2 years' },
+      { label: 'Annual recurring revenue', value: '$1M+', context: 'self-serve customers, in under 2 years' },
       { label: 'Activation rate', value: '50%', context: 'within 7 days' },
-      { label: 'PQL rate', value: '30%', context: 'within 7 days' },
-      { label: 'Time-to-value', value: '<1 day', context: 'down from 30 days' },
+      { label: 'Qualified for sales follow-up', value: '30%', context: 'within 7 days' },
+      { label: 'Time to get started', value: '<1 day', context: 'down from 30 days' },
       { label: 'Churn', value: '<5%', context: 'in key cohorts (from 30%)' }
     ],
     fullContext: {
-      context: 'Early-stage recipe software company with product-market fit but no self-serve motion. High-touch sales only, long time-to-value, unclear activation metrics.',
-      constraints: 'Lean team, limited engineering resources, complex product requiring significant user setup and content migration.',
+      context: 'meez made recipe software that people wanted, but every new customer had to go through sales. Getting set up took a long time, and the team needed a clearer picture of where people got stuck.',
+      constraints: 'The team was small. The product took time to set up, and customers needed to bring their existing recipes and data over.',
       actions: [
-        'Instrumented full-funnel tracking from signup to activation to revenue',
-        'Designed and shipped personalized onboarding flows based on user role',
-        'Built behavioral segmentation to identify and route PQLs to sales',
-        'Created lifecycle email campaigns in Intercom tied to product events',
-        'Reduced time-to-value from 30+ days to under 1 day through workflow redesign'
+        'Added tracking from signup through first use and payment',
+        'Built setup steps for different types of users',
+        'Used product activity to identify customers ready for sales follow-up',
+        'Created Intercom emails based on what people did in the product',
+        'Changed the setup process so people could get started in under a day instead of over a month'
       ],
-      results: 'Built self-serve revenue from $0 to $1M+ ARR in under 2 years. 50% activation rate and 30% PQL rate within 7 days. Churn reduced to under 5% in key cohorts.'
+      results: 'Customers signing up on their own went from $0 to over $1M in annual recurring revenue in under two years. Within seven days, 50% of new users activated and 30% qualified for sales follow-up. Customer churn fell below 5% in key groups.'
     }
   },
   {
     id: 'postman',
     company: 'Postman',
-    title: 'Crossed $100M Self-Serve ARR',
+    title: 'Helping the self-serve business reach $100M',
     role: 'Growth Data Science',
     metrics: [
-      { label: 'Self-serve ARR', value: '$100M+', context: 'milestone achieved' },
-      { label: 'PLG revenue growth', value: '+50%', context: 'year-over-year' },
-      { label: 'Forecast accuracy', value: '<5%', context: 'variance on free-to-paid' }
+      { label: 'Annual recurring revenue', value: '$100M+', context: 'from self-serve customers' },
+      { label: 'Product-led revenue growth', value: '+50%', context: 'year-over-year' },
+      { label: 'Forecast accuracy', value: '<5%', context: 'difference from actual free-to-paid results' }
     ],
     fullContext: {
-      context: 'Scaling PLG motion from tens of millions to $100M+ self-serve ARR. Needed sophisticated forecasting, experimentation, and analytics to support hypergrowth.',
+      context: 'Postman’s self-serve business was growing toward $100M in annual recurring revenue. The team needed better forecasts, experiments, and data to decide what to work on.',
       constraints: null,
       actions: [
-        'Built free-to-paid conversion forecasts with <5% variance',
-        'Designed experimentation framework for growth team',
-        'Instrumented behavioral funnels across millions of users',
-        'Created dashboards tracking activation, engagement, and revenue'
+        'Built forecasts of free users becoming paid customers that were within 5% of actual results',
+        'Set up a consistent way for the growth team to run experiments',
+        'Tracked how millions of users moved through the product',
+        'Built dashboards showing new users getting started, ongoing use, and revenue'
       ],
-      results: 'Supported +50% PLG revenue growth year-over-year and helped cross $100M self-serve ARR milestone.'
+      results: 'My work supported 50% year-over-year growth in product-led revenue and helped the self-serve business pass $100M in annual recurring revenue.'
     }
   },
   {
     id: 'recurly',
     company: 'Recurly',
-    title: 'Led Sales-led to PLG Shift',
+    title: 'Making it easier to start without sales',
     role: 'Head of Growth',
     metrics: [
       { label: 'Revenue growth', value: '3X', context: 'contributed to acquisition' },
       { label: 'Activation rate', value: '3X', context: 'improvement' },
-      { label: 'ARPU increase', value: '1.5X', context: 'through optimization' }
+      { label: 'Average revenue per user', value: '1.5X', context: 'after pricing and product changes' }
     ],
     fullContext: {
-      context: 'Leading company-wide transformation from Sales-led to Product-Led Growth at subscription billing platform powering global brands like Twitch & Paramount+.',
+      context: 'At Recurly, I helped customers get started with subscription billing without relying on a sales conversation for every step.',
       constraints: null,
       actions: [
-        'Led company-wide shift from Sales-led to PLG model',
-        'Built first Growth team from scratch',
-        'Ran experiments across acquisition, onboarding, and monetization',
-        '3X\'d activation rate through lifecycle optimization',
-        'Increased ARPU 1.5X through pricing tests and optimization',
-        'Introduced cohort-based growth modeling to guide GTM strategy'
+        'Led the move toward customers signing up and getting started on their own',
+        'Built the first Growth team',
+        'Tested ways to attract customers, help them get started, and turn free users into paying customers',
+        'Tripled activation by improving customer messages and the steps for getting started',
+        'Increased average revenue per user 1.5× through pricing tests',
+        'Built forecasts based on groups of customers to help plan sales and marketing'
       ],
-      results: 'Contributed to 3X revenue growth and successful Accel-KKR acquisition through PLG transformation and growth experimentation.'
+      results: 'This work contributed to 3× revenue growth and Recurly’s acquisition by Accel-KKR.'
     }
   },
   {
     id: 'braintree',
     company: 'Braintree/PayPal',
-    title: 'Launched ACH Product',
+    title: 'Launching bank payments',
     role: 'Director of Product',
     metrics: [
-      { label: 'Market access', value: '$43T', context: 'total addressable market' },
+      { label: 'Market access', value: '$43T', context: 'size of the domestic ACH payments market' },
       { label: 'Profitability achieved', value: '6 months', context: 'from product launch' }
     ],
     fullContext: {
-      context: 'Launching ACH payment product to access $43 trillion domestic payments market. Needed analytics strategy to track adoption and inform go-to-market.',
+      context: 'Braintree was adding ACH bank payments. I helped the team understand which merchants were using it and how the launch was going.',
       constraints: null,
       actions: [
-        'Designed instrumentation strategy for new product line',
-        'Built dashboards tracking merchant adoption and transaction volume',
-        'Supported GTM with data-driven insights'
+        'Planned what to track for the new payment product',
+        'Built dashboards showing merchant adoption and transaction volume',
+        'Used the data to help plan the launch and sales work'
       ],
-      results: 'Successful product launch into massive addressable market with robust tracking and reporting infrastructure.'
+      results: 'Launched ACH with tracking and reporting in place. The product reached profitability within six months.'
     }
   }
 ];
@@ -286,7 +286,7 @@ export const CLIENT_PORTFOLIO = [
     id: 'navinurses',
     name: 'Navi Nurses',
     industry: 'Healthcare',
-    description: 'Navi Nurses provides private duty nursing and caregiving at home in the Phoenix area. As Engineering Lead / Founding Engineer, I own the supporting platform and production outcomes across APIs, web, mobile, chat, and cloud infrastructure.',
+    description: 'Navi Nurses arranges nursing and caregiving at home in the Phoenix area. I’m the Engineering Lead / Founding Engineer, building and maintaining the web and mobile apps, APIs, chat, and servers.',
     image: '/navinurses.png',
     features: [
       'Patient Management',
@@ -306,7 +306,7 @@ export const CLIENT_PORTFOLIO = [
     id: 'reportinghub',
     name: 'Reporting Hub',
     industry: 'Analytics',
-    description: 'White-label insight delivery platform for Power BI. A plug-and-play, no-code portal built on Power BI Embedded with AI-powered BI Genius for creating custom AI agents from semantic models.',
+    description: 'A portal where companies share Power BI reports under their own brand. It also includes tools for building AI assistants that work with their business data.',
     image: '/reportinghub.png',
     features: [
       'Power BI Embedded',
@@ -326,7 +326,7 @@ export const CLIENT_PORTFOLIO = [
     id: 'n2t2',
     name: 'N2T2',
     industry: 'FinTech',
-    description: 'Human + AI workforce optimization platform for accounting firms. End-to-end workflows unifying human, financial, and operational planning in a continuous optimization loop.',
+    description: 'Software that helps accounting firms plan their staffing, finances, and workload, using AI alongside the people doing the work.',
     image: '/n2t2.png',
     features: [
       'Capacity Planning',
@@ -346,7 +346,7 @@ export const CLIENT_PORTFOLIO = [
     id: 'fluke',
     name: 'Fluke Calibration',
     industry: 'Industrial',
-    description: 'Global leader in precision calibration tools for accurate measurements. Fluke Calibration provides industry-leading instruments and software for metrology institutes and calibration labs worldwide.',
+    description: 'Tools and software that calibration labs use to check the accuracy of their measurements.',
     image: '/fluke.png',
     features: [
       'Product Catalog',

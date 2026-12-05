@@ -4,7 +4,7 @@ import { ContactContent } from "@/components/contact-content";
 export const metadata: Metadata = {
   title: "Contact — Consulting",
   description:
-    "Discuss a product, engineering, or growth engagement with Ethan Teng Consulting LLC.",
+    "Talk with Ethan Teng about building software, improving your product, or helping your team.",
 };
 
 export default function ConsultingContactPage() {

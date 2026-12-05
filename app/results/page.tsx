@@ -12,10 +12,9 @@ export const metadata: Metadata = {
 export default function ResultsPage() {
   return (
     <>
-      <PageIntro label="Earlier work" title="The work behind the numbers.">
-        Selected results from earlier roles at meez, Postman, Recurly, and
-        Braintree/PayPal. This experience shapes my products and consulting work
-        today.
+      <PageIntro label="Earlier work" title="A few things I’ve worked on.">
+        What I did at meez, Postman, Recurly, and Braintree/PayPal,
+        and what changed along the way.
       </PageIntro>
       <ConsultingNav current="/results" />
       <section
@@ -42,10 +41,10 @@ export default function ResultsPage() {
               </div>
               <p>{study.fullContext.results}</p>
               <details className="case-details">
-                <summary>Read the work &amp; context</summary>
+                <summary>More about the work</summary>
                 {study.fullContext.constraints && (
                   <>
-                    <h3>Constraints</h3>
+                    <h3>What made it difficult</h3>
                     <p>{study.fullContext.constraints}</p>
                   </>
                 )}

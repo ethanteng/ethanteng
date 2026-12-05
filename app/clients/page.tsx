@@ -14,11 +14,10 @@ export default function ClientsPage() {
   return (
     <>
       <PageIntro
-        label="Selected collaborations"
-        title="A range of products and teams."
+        label="Client work"
+        title="Some teams I’ve worked with."
       >
-        Work across healthcare, analytics, financial technology, and enterprise
-        software.
+        Projects in healthcare, reporting, finance, and measurement tools.
       </PageIntro>
       <ConsultingNav current="/clients" />
       <section
