@@ -15,10 +15,7 @@ export function WorkShowcase() {
             data-reveal
           >
             <div className="home-project-copy">
-              <div className="home-project-heading">
-                <h3>{project.company}</h3>
-                {project.status && <span>{project.status}</span>}
-              </div>
+              <h3 className="home-project-heading">{project.company}</h3>
               <p className="home-project-summary">{project.summary}</p>
               <p className="home-project-description">{project.cardDescription}</p>
               <a href={project.url} className="text-link">
@@ -32,7 +29,7 @@ export function WorkShowcase() {
               width={1280}
               height={720}
               sizes="(max-width: 700px) calc(100vw - 5.5rem), (max-width: 1160px) 44vw, 510px"
-                className="home-project-preview"
+              className="home-project-preview"
             />
           </article>
         ))}

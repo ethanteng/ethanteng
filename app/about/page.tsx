@@ -43,13 +43,13 @@ export default function AboutPage() {
           <p>
             I started HelloPorch because my mom couldn’t reliably use her phone
             anymore. It’s an app that pairs a family’s tablet with a familiar
-            big-button phone, so calling someone doesn’t mean navigating a touchscreen.
+            big-button phone. Pressing a loved one’s photo starts a video call.
           </p>
           <p>
-            I also built Uncloud, which keeps a household’s files, passwords,
-            and email on their own Mac. And Ask Linc, where people can ask
-            questions about their money and try out different plans. A calculation
-            engine does the math; AI explains what the numbers mean.
+            I also built Uncloud to keep a household’s files, passwords, and
+            email on their own hardware, without separate storage and password
+            subscriptions. With Ask Linc, people can connect their finances, ask
+            a question, and explore a plan based on their own numbers.
           </p>
           <p>
             At Navi Nurses, I’m the Engineering Lead / Founding Engineer. I build
