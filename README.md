@@ -32,8 +32,8 @@ npm run build
 - `lib/site.ts`: business identity, contact links, original services and prices, add-ons, historical case studies, and selected collaborations.
 - `lib/site-mode.ts`: URL-based mode selection, each mode’s home, and its primary navigation. No saved browser preference overrides the personal landing page.
 - `app/globals.css`: responsive layout, color tokens, typography, focus states, reduced motion, and print styles.
-- `components/work-showcase.tsx`: HelloPorch’s story and website capture, followed by Uncloud and Ask Linc. Shared messaging, status labels, and image paths come from `PRODUCTS` in `lib/experience.ts`. `NAVI_NURSES` is a separate engineering role; `CURRENT_WORK` combines them for About and both resumes.
-- `public/work/*-studio.jpg`: fresh public homepage captures from HelloPorch, Uncloud, and Ask Linc on December 5, 2026. These show public websites, not private application screens. Refresh these and status/pricing labels when the products change.
+- `components/work-showcase.tsx`: HelloPorch’s story and website capture, followed by Uncloud and Ask Linc. Shared messaging and image paths come from `PRODUCTS` in `lib/experience.ts`. `NAVI_NURSES` is a separate engineering role; `CURRENT_WORK` combines them for About and both resumes. Product cards focus on what each product does, without status or pricing badges.
+- `public/work/*-studio.jpg`: fresh public homepage captures from HelloPorch, Uncloud, and Ask Linc on December 5, 2026. These show public websites, not private application screens. Refresh the screenshots and descriptions when the products change.
 - `components/github-activity.tsx`: GitHub contributions, now on About below the personal story. Loading this server component is isolated with Suspense; it is no longer on the homepage.
 - `components/navbar.tsx`: an always-visible Personal / Consulting segmented switch and navigation for the active mode.
 - `components/consulting-nav.tsx`: navigation between services, case studies, collaborations, and approach.
@@ -71,9 +71,9 @@ Deployment remains on the repository’s existing Vercel setup. The redesign doe
 
 Product messaging was checked against the **live browser pages** on December 5, 2026; search-engine copies of these sites were older:
 
-- [HelloPorch](https://helloporch.store/) and [the founder story](https://helloporch.store/story): a video-calling app using a family’s existing compatible tablet and big-button phone. Family pilot signups are open. A custom keypad is future work, not the current required device. Ethan started it because his mom could no longer reliably use her phone.
-- [Uncloud](https://www.uncloud.life/): household files, passwords, and email on an existing Mac, with private accounts, imports, and remote access. The core app costs $99 once, with optional offsite backup. Buy/download has replaced early-access reservations. The Mac download is delivered by email; no Mac App Store release is implied.
-- [Ask Linc](https://asklinc.com/) and [About](https://asklinc.com/about): connected financial accounts, plans, cash-flow forecasts, and what-if scenarios. A calculation engine runs the numbers; AI explains the result. Inputs, assumptions, calculations, and sources are inspectable.
+- [HelloPorch](https://helloporch.store/) and [the founder story](https://helloporch.store/story): video calling for people who struggle with phones, including people with dementia, Parkinson’s, or limited dexterity. The app connects an existing compatible tablet to a big-button phone; pressing a loved one’s photo starts a video call. Ethan started it because his mom could no longer reliably use her phone.
+- [Uncloud](https://www.uncloud.life/): files, passwords, and a copy of household email on the user’s own hardware. It replaces cloud storage and password subscriptions, runs on an existing Mac without server setup, and provides private accounts and access from other devices.
+- [Ask Linc](https://asklinc.com/) and [About](https://asklinc.com/about): start with a financial question, connect accounts, and explore a plan based on those finances. Examples include retirement, buying a home, and taking time off. Users can compare options and inspect the numbers and assumptions. A calculation engine runs the numbers; AI explains the result.
 - Navi Nurses’ nursing/caregiving description, engineering role, stack, and production ownership are retained from the existing repository and supplied role details.
 
 The public sites establish product messaging. Founder roles and technical ownership come from Ethan’s supplied background and the existing resume. No start dates, adoption metrics, clinical outcomes, or unverified launch claims were inferred.

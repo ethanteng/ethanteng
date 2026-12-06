@@ -12,15 +12,15 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Ethan Teng: founder and builder of HelloPorch, Uncloud, and Ask Linc; Engineering Lead / Founding Engineer at Navi Nurses; and the person behind Ethan Teng Consulting LLC.",
+    "How Ethan Teng went from product and growth work to building HelloPorch, Uncloud, and Ask Linc, alongside leading engineering at Navi Nurses.",
 };
 
 export default function AboutPage() {
   return (
     <>
       <PageIntro label="About me" title="A little more about me.">
-        I’m a software engineer and founder. I like working on the idea
-        and writing the code.
+        I’ve worked across product, growth, and engineering. These days, I’m
+        building my own products and leading engineering at Navi Nurses.
       </PageIntro>
       <section className="wrap content-section about-grid">
         <div>
@@ -39,35 +39,42 @@ export default function AboutPage() {
           </div>
         </div>
         <div className="about-copy">
-          <h2>Why I’m building these.</h2>
+          <h2>How I got here.</h2>
           <p>
-            I started HelloPorch because my mom couldn’t reliably use her phone
-            anymore. It’s an app that pairs a family’s tablet with a familiar
-            big-button phone, so calling someone doesn’t mean navigating a touchscreen.
+            I studied computer science at Stanford and went on to work in
+            product and growth at meez, Postman, Recurly, and Braintree/PayPal.
+            Much of that work was about how people found a product, got started
+            with it, and decided whether to keep using it.
           </p>
           <p>
-            I also built Uncloud, which keeps a household’s files, passwords,
-            and email on their own Mac. And Ask Linc, where people can ask
-            questions about their money and try out different plans. A calculation
-            engine does the math; AI explains what the numbers mean.
+            HelloPorch started with my mom. Using her phone had become
+            difficult, and we couldn’t always reach her. I’m building it so she
+            can press a family member’s photo on a familiar big-button phone
+            and start a video call on the tablet beside her.
           </p>
           <p>
-            At Navi Nurses, I’m the Engineering Lead / Founding Engineer. I build
-            and maintain the software the team uses to arrange care at home:
-            the web and mobile apps, APIs, chat, and servers.
+            I’m also building Uncloud and Ask Linc. With Uncloud, I’m working
+            on making it easy for a household to keep files, passwords, and
+            email on a computer at home, while still using them from other
+            devices. Ask Linc helps people think through decisions like buying
+            a home or retiring sooner, with a plan based on their own finances.
           </p>
           <p>
-            I use AI agents to help write and test code. I decide how the
-            systems fit together, review the work, and check each update before
-            it goes out. I’m also the person responsible for keeping it running.
+            Alongside those projects, I lead engineering at Navi Nurses. I work
+            on the web and mobile apps the team uses to arrange care at home,
+            as well as the systems behind them. I’m responsible for keeping it
+            all running, too.
           </p>
           <p>
-            Through {SITE.company}, I help other founders and teams build
-            software, improve their products, and understand how people use them.
+            AI agents are part of my day-to-day work. I use them to help write
+            and test code. I review what comes back and decide what’s ready to
+            release. I make the architecture decisions and look after the
+            software once it’s live.
           </p>
           <p>
-            Earlier, I led product and growth work at meez, Postman, Recurly,
-            and Braintree/PayPal. I studied computer science at Stanford.
+            Through {SITE.company}, I also work with other founders and teams.
+            Sometimes that means building software; sometimes it means working
+            out why people are getting stuck in a product and what to change.
           </p>
           <div className="link-row">
             <Link href="/services" className="text-link">
@@ -78,7 +85,7 @@ export default function AboutPage() {
             </Link>
           </div>
           <div className="about-note">
-            <strong>Currently</strong>
+            <strong>Where I’m working now</strong>
             {CURRENT_WORK.map((work) => (
               <div className="about-current-work" key={work.id}>
                 <div>

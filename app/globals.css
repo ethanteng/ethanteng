@@ -332,21 +332,11 @@
   border-radius: 1.5rem;
 }
 .home-project-heading {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
   margin-bottom: 1rem;
-}
-.home-project-heading h3 {
   font-family: var(--font-heading);
   font-size: 1.875rem;
   letter-spacing: -0.035em;
   line-height: 1.2;
-}
-.home-project-heading > span {
-  font-size: 0.75rem;
-  color: var(--muted-foreground);
 }
 .home-project-summary {
   font-size: 1.1875rem;
@@ -1145,8 +1135,7 @@
   .home-work > h2 { font-size: 1.75rem; }
   .home-work { padding-bottom: 2.5rem; }
   .home-project { gap: 1.25rem; }
-  .home-project-heading { gap: 0.5rem 0.75rem; }
-  .home-project-heading h3 { font-size: 1.625rem; }
+  .home-project-heading { font-size: 1.625rem; }
   .home-project-summary { font-size: 1.0625rem; }
 }
 @media (max-width: 360px) {
