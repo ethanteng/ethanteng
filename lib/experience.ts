@@ -8,8 +8,8 @@ export const PRODUCTS = [
     role: "Founder / Builder",
     url: "https://helloporch.store/",
     category: "Accessible communication",
-    summary: "Video calls for people who struggle with phones.",
-    cardDescription: "I started HelloPorch because my mom couldn’t reliably use her phone. It connects a tablet to a familiar big-button phone. Press a loved one’s photo to start a video call.",
+    summary: "My mom couldn’t reliably use her phone anymore.",
+    cardDescription: "I started HelloPorch so she could still call us. It pairs a tablet with a familiar big-button phone, with family photos on the buttons. She presses the person she wants to talk to, and a video call starts on the tablet beside her.",
     description: "Video calling for people with dementia, Parkinson’s, or limited dexterity. Porch connects a family’s tablet to a familiar big-button phone, so pressing a loved one’s photo starts a video call.",
     contribution: "I started HelloPorch because my mom could no longer reliably use her phone. I design and build the app, including the calling controls and the family’s mobile app.",
     bullets: [
@@ -27,8 +27,8 @@ export const PRODUCTS = [
     role: "Founder / Builder",
     url: "https://www.uncloud.life/",
     category: "Household cloud",
-    summary: "Your files, passwords, and email. On your own hardware.",
-    cardDescription: "Replace cloud storage and password subscriptions, and keep a copy of your email at home. Everyone gets a private account they can reach from their other devices.",
+    summary: "I’m building Uncloud for people who’d rather keep their files at home.",
+    cardDescription: "It keeps your files, passwords, and a copy of your email on a computer you already own. You can still get to them from your phone or another device, and everyone at home has a private account. It means you can stop paying separately for storage and passwords.",
     description: "Files, passwords, and a copy of your email on your own hardware, without separate cloud storage and password subscriptions. Uncloud runs on an existing Mac, with private household accounts and access from other devices. No server setup needed.",
     contribution: "I design and build Uncloud, including the tools for moving files over, setting up private accounts, and connecting other devices.",
     bullets: [
@@ -46,8 +46,8 @@ export const PRODUCTS = [
     role: "Founder / Builder",
     url: "https://asklinc.com/",
     category: "Financial planning · AI",
-    summary: "A financial plan that starts with your question.",
-    cardDescription: "Connect your accounts and ask about retirement, buying a home, or taking time off. Linc uses AI to build a plan you can explore, with numbers and assumptions you can check.",
+    summary: "Ask Linc is for the money questions that come up when you’re thinking about a change.",
+    cardDescription: "Maybe you want to buy a home, take a year off, or retire sooner. I built Linc to help people work through those decisions using their actual finances. Its AI puts together a plan you can change and ask questions about, with the numbers and assumptions there for you to check.",
     description: "Connect your finances and ask about a decision, like retiring sooner or buying a home. Ask Linc builds a plan around your numbers so you can compare options and check the assumptions. A calculation engine does the math; AI explains the results.",
     contribution: "I founded and built Ask Linc, including account connections, cash-flow forecasts, and the chat where people ask financial questions.",
     bullets: [
