@@ -147,7 +147,7 @@ export default function ServicesPage() {
               Send me a little about the project and where you’re stuck.
             </p>
           </div>
-          <Link href="/services/contact" className="action-link">
+          <Link href="/contact" className="action-link">
             Discuss a project <ArrowRight aria-hidden="true" />
           </Link>
         </div>

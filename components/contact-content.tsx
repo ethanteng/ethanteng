@@ -13,14 +13,14 @@ export function ContactContent({
       <PageIntro
         label={consulting ? SITE.company : "Get in touch"}
         title={
-          consulting ? "Let’s talk about what you’re building." : "Say hello."
+          consulting ? "Let’s talk about your growth." : "Say hello."
         }
       >
         {consulting
-          ? "Tell me about your product, the problem you’re working through, and where you could use help."
+          ? "Tell me about your product, where people drop off, and where you could use help."
           : "Have a question about HelloPorch, Uncloud, Ask Linc, or an idea you’d like to share? Send me a note."}
       </PageIntro>
-      {consulting && <ConsultingNav current="/services/contact" />}
+      {consulting && <ConsultingNav current="/contact" />}
       <section className="wrap content-section contact-grid">
         <div>
           <a className="contact-email" href={`mailto:${SITE.email}`}>

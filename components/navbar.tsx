@@ -13,40 +13,37 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
-import { getSiteMode, MODE_HOME, MODE_NAVIGATION } from "@/lib/site-mode";
+import { NAVIGATION, SITE } from "@/lib/site";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const mode = getSiteMode(pathname);
-  const consulting = mode === "consulting";
-  const navigation = MODE_NAVIGATION[mode];
 
   return (
     <header className="site-header">
       <div className="wrap nav-inner">
         <Link
-          href={MODE_HOME[mode]}
+          href="/"
           className="wordmark"
-          aria-label={`${consulting ? "Ethan Teng Consulting" : "Ethan Teng"} — Home`}
+          aria-label="Ethan Teng — Home"
         >
           <BrandMark />
           Ethan Teng
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
-          {navigation.map((item) => (
+          {NAVIGATION.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               aria-current={pathname === item.href ? "page" : undefined}
-              className={item.name === "Contact" ? "nav-contact" : undefined}
             >
               {item.name}
-              {item.name === "Contact" && (
-                <ArrowUpRight size={15} aria-hidden="true" />
-              )}
             </Link>
           ))}
+          <a href={SITE.calendly} className="nav-contact">
+            Book a call
+            <ArrowUpRight size={15} aria-hidden="true" />
+          </a>
         </nav>
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger asChild>
@@ -60,16 +57,10 @@ export function Navbar() {
             </Button>
           </SheetTrigger>
           <SheetContent className="p-7 pt-14">
-            <SheetTitle>
-              {consulting ? "Ethan Teng Consulting LLC" : "Ethan Teng"}
-            </SheetTitle>
-            <SheetDescription>
-              {consulting
-                ? "Product, engineering, and growth"
-                : "Founder & engineer"}
-            </SheetDescription>
+            <SheetTitle>{SITE.company}</SheetTitle>
+            <SheetDescription>{SITE.title}</SheetDescription>
             <nav className="mobile-nav" aria-label="Mobile navigation">
-              {navigation.map((item) => (
+              {NAVIGATION.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
@@ -79,25 +70,12 @@ export function Navbar() {
                   {item.name}
                 </Link>
               ))}
+              <a href={SITE.calendly} onClick={() => setOpen(false)}>
+                Book a call
+              </a>
             </nav>
           </SheetContent>
         </Sheet>
-        <nav className="mode-switch" aria-label="Site mode">
-          <Link
-            href={MODE_HOME.personal}
-            aria-current={mode === "personal" ? "true" : undefined}
-            onClick={() => setOpen(false)}
-          >
-            Personal
-          </Link>
-          <Link
-            href={MODE_HOME.consulting}
-            aria-current={consulting ? "true" : undefined}
-            onClick={() => setOpen(false)}
-          >
-            Consulting
-          </Link>
-        </nav>
       </div>
     </header>
   );
