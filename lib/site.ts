@@ -1,14 +1,26 @@
 export const SITE = {
   name: 'Ethan Teng',
   company: 'Ethan Teng Consulting LLC',
-  title: 'Founder & Engineer',
-  description: 'Hi, I’m Ethan. I build HelloPorch, Uncloud, and Ask Linc, and lead engineering at Navi Nurses. I also help other teams through Ethan Teng Consulting LLC.',
+  title: 'Growth consulting for self-serve software',
+  description: 'Ethan Teng helps self-serve software teams turn signups into paying customers: onboarding, activation, lifecycle email, pricing, and product analytics. Former VP Growth at meez; growth at Postman and Recurly.',
   email: 'ethan@ethanteng.com',
   phone: '415-867-6937',
   social: { github: 'https://github.com/ethanteng', linkedin: 'https://www.linkedin.com/in/ethanteng' },
   calendly: 'https://calendly.com/ethanteng-sf/plg',
-  cta: { primary: '/contact', secondary: '/#work' }
+  studio: 'https://baudstudios.com',
+  cta: { primary: '/contact', secondary: '/#pricing' }
 };
+
+// Single site navigation; the Personal/Consulting split is gone.
+export const NAVIGATION = [
+  { name: 'Pricing', href: '/#pricing' },
+  { name: 'Case studies', href: '/results' },
+  { name: 'How it works', href: '/#how' },
+  { name: 'About', href: '/about' },
+] as const;
+
+// Consulting clients shown on the homepage.
+export const CLIENTS = ['Navi Nurses', 'Reporting Hub', 'N2T2', 'Fluke Calibration'];
 
 export const OFFERS = [
   {

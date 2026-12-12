@@ -4,9 +4,9 @@ import { ContactContent } from "@/components/contact-content";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Ethan Teng about HelloPorch, Uncloud, Ask Linc, or an idea you’d like to share.",
+    "Talk with Ethan Teng about growth, onboarding, pricing, or product analytics for your software.",
 };
 
 export default function ContactPage() {
-  return <ContactContent />;
+  return <ContactContent consulting />;
 }
