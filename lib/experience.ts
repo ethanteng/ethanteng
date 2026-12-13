@@ -131,22 +131,6 @@ export const CAREER = [
   },
 ];
 
-export const EARLIER_ROLES = [
-  {
-    company: "Daylight",
-    role: "Head of Product & Growth",
-    dates: "2020–2021",
-    description:
-      "Led the launch of a consumer banking app for the LGBTQ+ community.",
-  },
-  {
-    company: "Zipongo",
-    role: "Senior Product Manager",
-    dates: "2015–2016",
-    description: "Helped develop a digital health platform used by Fortune 500 employers.",
-  },
-];
-
 export const BUILD_PRINCIPLES = [
   {
     title: "Work out what’s needed.",

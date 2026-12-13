@@ -1,94 +1,198 @@
 import type { Metadata } from "next";
-import { Download } from "lucide-react";
-import { PageIntro } from "@/components/page-intro";
-import { CURRENT_WORK, CAREER, EARLIER_ROLES } from "@/lib/experience";
-import { SITE } from "@/lib/site";
+import { ArrowUpRight, Download } from "lucide-react";
+import { RESUME, splitHighlights, type Role } from "@/lib/resume";
 
 export const metadata: Metadata = {
   title: "Resume",
   description:
-    "Ethan Teng’s experience as founder and builder of HelloPorch, Uncloud, and Ask Linc, Engineering Lead / Founding Engineer at Navi Nurses, and product and growth leader.",
+    "Ethan Teng’s resume: engineering, product, and growth. Engineering Lead at Navi Nurses, founder of Baud Studios and Ethan Teng Consulting, and former VP Growth at meez.",
 };
+
+const { person, highlights, experience, skills, education, languages, featured } =
+  RESUME;
+const { contact } = person;
+
+function Rich({ text }: { text: string }) {
+  return (
+    <>
+      {splitHighlights(text).map((part, i) =>
+        part.highlight ? (
+          <strong key={i} className="font-semibold text-primary">
+            {part.text}
+          </strong>
+        ) : (
+          part.text
+        ),
+      )}
+    </>
+  );
+}
+
+function RoleEntry({ role }: { role: Role }) {
+  return (
+    <article className="rs-role">
+      <div className="rs-role-header">
+        <h3>
+          {role.company} <span>· {role.title}</span>
+        </h3>
+        <p className="rs-dates">{role.dates}</p>
+      </div>
+      <p className="rs-context">{role.context}</p>
+      {role.products && (
+        <div className="rs-products">
+          {role.products.map((product) => (
+            <a key={product.name} href={product.url} className="rs-product">
+              <span className="rs-product-name">{product.name}</span>
+              <span className="rs-product-domain">
+                {product.domain} <ArrowUpRight aria-hidden="true" />
+              </span>
+              <span className="rs-product-description">
+                {product.description}
+              </span>
+            </a>
+          ))}
+        </div>
+      )}
+      {role.bullets && (
+        <ul className="rs-bullets">
+          {role.bullets.map((bullet) => (
+            <li key={bullet}>
+              <Rich text={bullet} />
+            </li>
+          ))}
+        </ul>
+      )}
+      {role.clients && (
+        <p className="rs-clients">
+          <span>Clients:</span> {role.clients.join(", ")}
+        </p>
+      )}
+    </article>
+  );
+}
 
 export default function ResumePage() {
   return (
     <>
-      <PageIntro label="Resume" title="Ethan Teng">
-        Founder &amp; Engineering Lead. I design, build, and maintain software,
-        with earlier experience in product and growth.
-      </PageIntro>
-      <div className="wrap content-section max-w-4xl">
-        <div className="resume-heading">
-          <div>
-            <a className="text-link" href={`mailto:${SITE.email}`}>
-              {SITE.email}
-            </a>
-            <p className="subtle text-sm">{SITE.phone} · ethanteng.com</p>
-          </div>
+      <section className="wrap rs-hero">
+        <div className="rs-hero-copy">
+          <p className="eyebrow text-primary">{person.eyebrow}</p>
+          <h1>{person.name}</h1>
+          <p className="rs-headline">
+            {person.headline}{" "}
+            <span className="text-primary">{person.headlineAccent}</span>
+          </p>
+          <p className="rs-intro">{person.intro}</p>
+        </div>
+        <aside aria-label="Contact" className="rs-contact">
+          <dl>
+            <div>
+              <dt>Email</dt>
+              <dd>
+                <a href={`mailto:${contact.email}`}>{contact.email}</a>
+              </dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd>
+                <a href={contact.phoneHref}>{contact.phone}</a>
+              </dd>
+            </div>
+            <div>
+              <dt>LinkedIn</dt>
+              <dd>
+                <a href={contact.linkedinHref}>
+                  {contact.linkedin.replace("linkedin.com/", "")}
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Based in</dt>
+              <dd>{contact.location}</dd>
+            </div>
+          </dl>
           <a
-            className="action-link no-print"
+            className="action-link w-full"
             href="/api/generate-resume"
             download="Ethan_Teng_Resume.pdf"
           >
-            Download resume <Download aria-hidden="true" />
+            Download PDF <Download aria-hidden="true" />
           </a>
+        </aside>
+      </section>
+
+      <section aria-label="Highlights" className="rs-highlights">
+        <div className="wrap">
+          {highlights.map((item) => (
+            <div key={item.value}>
+              <p className="rs-stat-value">{item.value}</p>
+              <p className="rs-stat-label">{item.label}</p>
+            </div>
+          ))}
         </div>
-        <section className="mt-10" aria-labelledby="current-heading">
-          <h2 id="current-heading" className="eyebrow subtle">
-            Current work
-          </h2>
-          {CURRENT_WORK.map((job) => (
-            <article className="resume-block" key={job.id}>
-              <h3>{job.company}</h3>
-              <p className="role">{job.role}</p>
-              <p className="dates">Current</p>
-              <p className="subtle">{job.description}</p>
-              <ul className="resume-list">
-                {job.bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
-                ))}
-              </ul>
-            </article>
+      </section>
+
+      <div className="wrap rs-main">
+        <div className="rs-experience">
+          <h2>Now</h2>
+          {experience.now.map((role) => (
+            <RoleEntry key={role.company} role={role} />
           ))}
-        </section>
-        <section className="mt-12" aria-labelledby="previous-heading">
-          <h2 id="previous-heading" className="eyebrow subtle">
-            Previous experience
-          </h2>
-          {CAREER.map((job) => (
-            <article className="resume-block" key={job.company}>
-              <h3>{job.company}</h3>
-              <p className="role">{job.role}</p>
-              <p className="dates">{job.dates}</p>
-              <ul className="resume-list">
-                {job.bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
-                ))}
-              </ul>
-            </article>
+          <h2 className="rs-before">Before</h2>
+          {experience.before.map((role) => (
+            <RoleEntry key={role.company} role={role} />
           ))}
-          {EARLIER_ROLES.map((job) => (
-            <article className="resume-block" key={job.company}>
-              <h3>{job.company}</h3>
-              <p className="role">{job.role}</p>
-              <p className="dates">{job.dates}</p>
-              <p className="subtle">{job.description}</p>
-            </article>
-          ))}
-        </section>
-        <section className="resume-block">
-          <h2 className="eyebrow subtle mb-4">Education</h2>
-          <h3>Stanford University</h3>
-          <p className="subtle">B.S. in Computer Science</p>
-        </section>
-        <section className="resume-block">
-          <h2 className="eyebrow subtle mb-4">Tools and experience</h2>
-          <p className="subtle">
-            .NET / XAF APIs · React · React Native · Chat · Azure · CI/CD ·
-            AI coding agents · SQL &amp; analytics · Product
-            strategy · Onboarding &amp; pricing · Experimentation
+          <p className="rs-earlier">
+            <span>Earlier:</span> {experience.earlier}
           </p>
-        </section>
+        </div>
+
+        <aside aria-label="Skills and education" className="rs-aside">
+          <section>
+            <h2>Skills</h2>
+            {skills.map((group) => (
+              <div key={group.group} className="rs-skill-group">
+                <h3>{group.group}</h3>
+                <ul>
+                  {group.items.map((item) => (
+                    <li
+                      key={item}
+                      className={item === group.accentItem ? "rs-chip-accent" : undefined}
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </section>
+          <section className="rs-aside-block">
+            <h2>Education</h2>
+            {education.map((item) => (
+              <div key={item.school}>
+                <h3>{item.school}</h3>
+                <p>{item.detail}</p>
+              </div>
+            ))}
+          </section>
+          <section className="rs-aside-block">
+            <h2>Languages</h2>
+            <ul className="rs-languages">
+              {languages.map((language) => (
+                <li key={language.name}>
+                  {language.name} <span>({language.level})</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+          <a href={featured.url} className="rs-featured">
+            <span className="rs-featured-label">{featured.label}</span>
+            <span className="rs-featured-title">{featured.title}</span>
+            <span className="rs-featured-source">
+              {featured.source} <ArrowUpRight aria-hidden="true" />
+            </span>
+          </a>
+        </aside>
       </div>
     </>
   );
