@@ -1,0 +1,257 @@
+{
+  "_notes": [
+    "Single source of truth for both the /resume web page and the PDF.",
+    "Text wrapped in **double asterisks** is a highlighted metric: render it semibold in the brand blue (#1f3fd1).",
+    "Where a role has a `pdf` object, the PDF uses those shorter strings; otherwise it uses the web strings."
+  ],
+  "person": {
+    "name": "Ethan Teng",
+    "eyebrow": "Resume",
+    "headline": "I build, ship, and grow software businesses.",
+    "headlineAccent": "Engineering, product, and growth.",
+    "intro": "Today I lead engineering at Navi Nurses and run Baud Studios, my independent product studio, with AI agents working across the stack. Before that, I led product and growth at meez, Postman, Recurly, and Braintree.",
+    "pdf": {
+      "tagline": "Engineering, product & growth",
+      "intro": "I build, ship, and grow software businesses, with AI agents across engineering, product, growth, and operations."
+    },
+    "contact": {
+      "email": "ethan@ethanteng.com",
+      "phone": "415-867-6937",
+      "phoneHref": "tel:+14158676937",
+      "website": "ethanteng.com",
+      "websiteHref": "https://www.ethanteng.com",
+      "linkedin": "linkedin.com/in/ethanteng",
+      "linkedinHref": "https://www.linkedin.com/in/ethanteng",
+      "location": "Oakland, CA"
+    }
+  },
+  "highlights": [
+    {
+      "value": "$0 → $1M+",
+      "label": "Self-serve ARR built at meez in under two years, as a team of one",
+      "pdfLabel": "Self-serve ARR built at meez as a team of one"
+    },
+    {
+      "value": "$100M+",
+      "label": "Self-serve ARR at Postman, where I owned growth analytics and forecasting",
+      "pdfLabel": "Self-serve ARR at Postman; I owned forecasting"
+    },
+    {
+      "value": "< 1 hour",
+      "label": "Median PR time-to-merge at Navi Nurses, down from days, with AI agents",
+      "pdfLabel": "Median PR merge time at Navi, down from days"
+    },
+    {
+      "value": "20 years",
+      "label": "Across product, growth, data science, and engineering",
+      "pdfLabel": "Product, growth, data, and engineering"
+    }
+  ],
+  "experience": {
+    "now": [
+      {
+        "company": "Baud Studios",
+        "title": "Founder",
+        "dates": "Jun 2025 – Present",
+        "context": "An independent studio where I design, build, launch, and grow my own products. I own strategy, UX, full-stack engineering, AI architecture, pricing, and growth, with AI agents embedded in every workflow.",
+        "products": [
+          {
+            "name": "Uncloud",
+            "url": "https://uncloud.life",
+            "domain": "uncloud.life",
+            "description": "A private cloud for your household, on hardware you already own."
+          },
+          {
+            "name": "HelloPorch",
+            "url": "https://helloporch.store",
+            "domain": "helloporch.store",
+            "description": "One-button video calling for people with Parkinson’s or dementia. Piloting with families."
+          },
+          {
+            "name": "Ask Linc",
+            "url": "https://asklinc.com",
+            "domain": "asklinc.com",
+            "description": "AI financial analysis that shows its work. AI reasons; a deterministic engine does the math.",
+            "pdfDescription": "AI financial analysis: AI reasons, a deterministic engine does the math."
+          }
+        ],
+        "pdf": {
+          "context": "Independent studio where I design, build, launch, and grow my own products. I own strategy, UX, full-stack engineering, AI architecture, pricing, and growth."
+        }
+      },
+      {
+        "company": "Navi Nurses",
+        "title": "Engineering Lead & Founding Engineer",
+        "dates": "Aug 2025 – Present",
+        "context": "Home nursing provider in the Phoenix area. I own the platform’s architecture, delivery, and production operations.",
+        "bullets": [
+          "Took over **4 codebases** from a 6-person contract team and moved the company to a lean, AI-native engineering model",
+          "Launched **NaviOS** across web, iOS, and Android in June 2026",
+          "Built an agent dev workflow (Claude, Cursor, automated review, CI gates, monitoring): median PR merge time from days to **under an hour**",
+          "Run the full stack: C#/.NET, React, React Native, real-time chat, Azure, plus Stripe, QuickBooks, HubSpot, Auth0, and Twilio"
+        ],
+        "pdf": {
+          "context": "Home nursing provider in Phoenix. I own architecture, delivery, and production operations.",
+          "bullets": [
+            "Took over **4 codebases** from a 6-person contract team; moved to a lean, AI-native model",
+            "Launched NaviOS across web, iOS, and Android in June 2026",
+            "Agent dev workflow (Claude, Cursor, CI gates): PR merge time from days to **< 1 hour**",
+            "Full stack: C#/.NET, React, React Native, Azure; Stripe, QuickBooks, HubSpot, Twilio"
+          ]
+        }
+      },
+      {
+        "company": "Ethan Teng Consulting",
+        "title": "Founder",
+        "dates": "Jun 2025 – Present",
+        "context": "I help self-serve SaaS companies turn free signups into paying, retained customers: activation, pricing, lifecycle, and analytics.",
+        "clients": [
+          "Navi Nurses",
+          "Reporting Hub",
+          "N2T2",
+          "Fluke Calibration"
+        ],
+        "pdf": {
+          "context": "Help self-serve SaaS companies turn free signups into paying, retained customers. Clients: Navi Nurses, Reporting Hub, N2T2, Fluke Calibration."
+        }
+      }
+    ],
+    "before": [
+      {
+        "company": "meez",
+        "title": "VP Growth & Self-Serve Revenue",
+        "dates": "Mar 2023 – May 2025",
+        "context": "Recipe platform for chefs and culinary teams. I built the self-serve business as a one-person growth team, from signup to sales handoff.",
+        "bullets": [
+          "**$0 → $1M+** self-serve ARR in under two years",
+          "**50%** of signups activated within 7 days; time-to-value cut from 30 days to 1",
+          "Churn cut from 30% to **under 5%** in key cohorts through behavioral re-engagement",
+          "**+20%** direct purchases from pricing research; PQL routing qualified 30% of signups in 7 days"
+        ],
+        "pdf": {
+          "context": "Recipe platform for chefs. Built the self-serve business as a one-person growth team.",
+          "bullets": [
+            "**$0 → $1M+** self-serve ARR in under two years",
+            "**50%** of signups activated in 7 days; time-to-value cut from 30 days to 1",
+            "Churn cut from 30% to **under 5%** in key cohorts via behavioral re-engagement",
+            "**+20%** direct purchases from pricing research; PQLs = 30% of signups"
+          ]
+        }
+      },
+      {
+        "company": "Postman",
+        "title": "Senior Data Scientist, Growth",
+        "dates": "Nov 2021 – Feb 2023",
+        "context": "Owned growth analytics while the self-serve business grew 50% and crossed $100M ARR.",
+        "bullets": [
+          "Built the free-to-paid revenue forecast used for board planning, with **<5% variance**",
+          "Created PQL and monetization frameworks adopted across Growth, Product, and GTM",
+          "Led experiment analysis for pricing, onboarding, and workspace creation"
+        ],
+        "pdf": {
+          "context": "Owned growth analytics while self-serve grew 50% and crossed $100M ARR.",
+          "bullets": [
+            "Built the free-to-paid revenue forecast used for board planning, at **<5% variance**",
+            "Created PQL and monetization frameworks adopted across Growth, Product, and GTM",
+            "Led experiment analysis for pricing, onboarding, and workspace creation"
+          ]
+        }
+      },
+      {
+        "company": "Daylight",
+        "title": "Head of Product & Growth",
+        "dates": "Nov 2020 – Oct 2021",
+        "context": "Sole product leader at a digital bank for the LGBTQ+ community, from pre-launch through post-seed, across iOS, Android, and web.",
+        "bullets": [
+          "Grew the pre-launch waitlist to **50,000+** through community-led acquisition",
+          "**Doubled retention** with behavioral messaging and changes to feature access"
+        ]
+      },
+      {
+        "company": "Recurly",
+        "title": "Head of Growth",
+        "dates": "May 2018 – Nov 2020",
+        "context": "Owned product-led growth, from signup to monetization, at a subscription billing platform.",
+        "bullets": [
+          "**+30%** trial-to-paid conversion from onboarding redesign and pricing experiments",
+          "**+22%** customer lifetime value through churn reduction and lifecycle programs",
+          "Built the PQL scoring model and the SQL and Looker experimentation stack"
+        ]
+      },
+      {
+        "company": "Braintree (PayPal)",
+        "title": "Director of Product Management",
+        "dates": "Apr 2016 – Nov 2017",
+        "context": "Led the cross-functional launch of ACH payments on Braintree’s platform for merchants and developers."
+      }
+    ],
+    "earlier": "Senior Product Manager at Zipongo (2015–2016); product roles at wikiHow and ThoughtWorks."
+  },
+  "skills": [
+    {
+      "group": "Engineering",
+      "items": [
+        "C# / .NET",
+        "React",
+        "React Native",
+        "Azure",
+        "CI/CD",
+        "AI coding agents"
+      ],
+      "accentItem": "AI coding agents",
+      "pdfText": "C#/.NET, React, React Native, Azure, CI/CD, AI coding agents (Claude, Cursor)"
+    },
+    {
+      "group": "Growth & data",
+      "items": [
+        "SQL",
+        "Snowflake",
+        "Looker & Sigma",
+        "Experimentation",
+        "Forecasting"
+      ],
+      "pdfText": "SQL, Snowflake, Looker, Sigma, experimentation, revenue forecasting"
+    },
+    {
+      "group": "Product",
+      "items": [
+        "Onboarding & activation",
+        "Pricing & packaging",
+        "Lifecycle",
+        "PLG & PQLs"
+      ],
+      "pdfText": "Onboarding and activation, pricing and packaging, lifecycle, PLG and PQLs"
+    }
+  ],
+  "education": [
+    {
+      "school": "Stanford University",
+      "detail": "B.S., Computer Science"
+    },
+    {
+      "school": "UC Berkeley, Haas",
+      "detail": "Certificate, Blockchain Technologies (2020)",
+      "pdfDetail": "Certificate, Blockchain (2020)"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "native"
+    },
+    {
+      "name": "Mandarin",
+      "level": "limited working"
+    },
+    {
+      "name": "Japanese, Spanish",
+      "level": "elementary"
+    }
+  ],
+  "featured": {
+    "label": "Featured case study",
+    "title": "Driving $1M+ in self-serve revenue at meez",
+    "source": "Navattic",
+    "url": "https://www.navattic.com/customers/meez"
+  }
+}
